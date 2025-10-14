@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              display: ["Public Sans"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23374151' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+      }
+      .dark .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23f9fafb' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark">
+<header class="sticky top-0 z-10 flex h-16 shrink-0 items-center justify-between border-b border-background-light/10 bg-background-light/80 px-4 backdrop-blur-sm dark:border-background-dark/10 dark:bg-background-dark/80">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-black dark:text-white">
+<span class="material-symbols-outlined"> arrow_back </span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-black dark:text-white">Report a Problem</h1>
+<div class="h-10 w-10"></div>
+</header>
+<main class="flex-1 overflow-y-auto">
+<div class="p-4">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-sm font-medium text-black/80 dark:text-white/80" for="category">Category</label>
+<select class="form-select w-full rounded-lg border-none bg-background-dark/10 p-4 text-black ring-1 ring-inset ring-black/10 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-background-light/10 dark:text-white dark:ring-white/10 dark:focus:ring-primary" id="category">
+<option selected="">Select a category</option>
+<option value="pothole">Pothole</option>
+<option value="streetlight">Streetlight Out</option>
+<option value="water">Water Leak</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-medium text-black/80 dark:text-white/80" for="title">Title</label>
+<input class="w-full rounded-lg border-none bg-background-dark/10 p-4 text-black ring-1 ring-inset ring-black/10 placeholder:text-black/50 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-background-light/10 dark:text-white dark:ring-white/10 dark:placeholder:text-white/50 dark:focus:ring-primary" id="title" placeholder="e.g., Large pothole on Main St" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-medium text-black/80 dark:text-white/80" for="description">Description</label>
+<textarea class="w-full resize-none rounded-lg border-none bg-background-dark/10 p-4 text-black ring-1 ring-inset ring-black/10 placeholder:text-black/50 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-background-light/10 dark:text-white dark:ring-white/10 dark:placeholder:text-white/50 dark:focus:ring-primary" id="description" placeholder="Provide details about the problem..." rows="4"></textarea>
+</div>
+<div>
+<h2 class="text-lg font-bold text-black dark:text-white">Location</h2>
+<div class="mt-4 space-y-4">
+<div class="space-y-2">
+<label class="text-sm font-medium text-black/80 dark:text-white/80" for="address">Address</label>
+<input class="w-full rounded-lg border-none bg-background-dark/10 p-4 text-black ring-1 ring-inset ring-black/10 placeholder:text-black/50 focus:ring-2 focus:ring-inset focus:ring-primary dark:bg-background-light/10 dark:text-white dark:ring-white/10 dark:placeholder:text-white/50 dark:focus:ring-primary" id="address" placeholder="Enter an address or drop a pin" type="text"/>
+</div>
+<div class="aspect-video w-full rounded-xl bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgvNVe5d0zROG7uO6JHQLNCkAuD2wy-X8wNyLixrLrJ_SMLQdnu9ilgc1de2dsBSoNdG33YgW5TYPevNBp1xWPFkFySwcwBV7hlmdNhZabIFUmBzCLlC_lVNFYGSCdOFr9p7R3CrUqGqFQSYFiaUEXqysljQxa7QwtkuP2ICjynv0PJCjeeL77Y0g4SqmjebpZbyH_zXdED32P1p5YVf66c4KX2xP4WIXGDuZYGMe09bmklAkL1PQYj8_8fGysH_jHhQdt-sqaDbTz");'></div>
+</div>
+</div>
+<div>
+<h2 class="text-lg font-bold text-black dark:text-white">Photos</h2>
+<div class="mt-4 flex flex-col items-center justify-center rounded-xl border-2 border-dashed border-black/20 p-8 text-center dark:border-white/20">
+<span class="material-symbols-outlined text-4xl text-black/50 dark:text-white/50"> add_a_photo </span>
+<p class="mt-2 text-lg font-bold text-black dark:text-white">Add a photo</p>
+<p class="mt-1 text-sm text-black/60 dark:text-white/60">Help us understand the problem better.</p>
+<button class="mt-4 rounded-full bg-primary/20 px-6 py-2.5 text-sm font-bold text-primary hover:bg-primary/30 dark:bg-primary/20 dark:hover:bg-primary/30" type="button">Upload Photo</button>
+</div>
+</div>
+<button class="w-full rounded-xl bg-primary py-4 text-base font-bold text-white shadow-lg shadow-primary/20 hover:bg-primary/90" type="submit">Submit Report</button>
+</form>
+</div>
+</main>
+<footer class="sticky bottom-0 z-10 border-t border-background-dark/10 bg-background-light/80 backdrop-blur-sm dark:border-background-light/10 dark:bg-background-dark/80">
+<nav class="flex items-center justify-around px-2 pb-2 pt-1">
+<a class="flex flex-col items-center gap-1 p-2 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> home </span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> list_alt </span>
+<span class="text-xs font-medium">Services</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> notifications </span>
+<span class="text-xs font-medium">Alerts</span>
+</a>
+<a class="rounded-full bg-primary/10 p-2 text-primary dark:bg-primary/20" href="#">
+<div class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined"> campaign </span>
+<span class="text-xs font-bold">Report</span>
+</div>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-black/60 dark:text-white/60" href="#">
+<span class="material-symbols-outlined"> settings </span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
