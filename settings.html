@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1173d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "content-light": "#101922",
+                        "content-dark": "#f6f7f8",
+                        "subtle-light": "#6b7280",
+                        "subtle-dark": "#9ca3af",
+                        "border-light": "#e5e7eb",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col justify-between overflow-x-hidden">
+<div class="flex-grow">
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-content-light dark:text-content-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold text-content-light dark:text-content-dark pr-10">Settings</h1>
+</header>
+<main class="px-4">
+<section class="pt-4 pb-2">
+<h2 class="text-xl font-bold text-content-light dark:text-content-dark">Account</h2>
+</section>
+<div class="flex flex-col divide-y divide-border-light dark:divide-border-dark rounded-lg bg-white dark:bg-content-light/5 overflow-hidden">
+<a class="flex items-center gap-4 p-4 active:bg-primary/10" href="#">
+<div class="h-14 w-14 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAb42NaW6l3rcwkQ745nXBRBdtaibpsAWMQ58TpUIEpVzsc7eymXK69t0TlQKHMVy2Ckr7dCAlC3xQ7A8XV3V06SMZw_RINqRVc-eWFI84E4agcJqntf3NVtttaOi3rQ4U7yAtAq01EtfuCKfL3slb9iNjQ3gRqcYrPRzAJoE226SSXGAVdjakqI9iP8uA5R-6qRxRFrvGp60E8QBho8aYLLYN8GzQx0MkdENCuZcj2qbmdWy2rb6uXIz1X88ZXpPshCR214RtVEuwr");'></div>
+<div class="flex-1">
+<p class="font-medium text-content-light dark:text-content-dark">Profile</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Manage your profile</p>
+</div>
+<span class="material-symbols-outlined text-subtle-light dark:text-subtle-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 active:bg-primary/10" href="#">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex-1">
+<p class="font-medium text-content-light dark:text-content-dark">Locations</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Manage your saved locations</p>
+</div>
+<span class="material-symbols-outlined text-subtle-light dark:text-subtle-dark">chevron_right</span>
+</a>
+</div>
+<section class="pt-8 pb-2">
+<h2 class="text-xl font-bold text-content-light dark:text-content-dark">Notifications</h2>
+</section>
+<div class="flex flex-col divide-y divide-border-light dark:divide-border-dark rounded-lg bg-white dark:bg-content-light/5 overflow-hidden">
+<a class="flex items-center gap-4 p-4 active:bg-primary/10" href="#">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div class="flex-1">
+<p class="font-medium text-content-light dark:text-content-dark">Preferences</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Manage your notification preferences</p>
+</div>
+<span class="material-symbols-outlined text-subtle-light dark:text-subtle-dark">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-4 active:bg-primary/10" href="#">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">tune</span>
+</div>
+<div class="flex-1">
+<p class="font-medium text-content-light dark:text-content-dark">Settings</p>
+<p class="text-sm text-subtle-light dark:text-subtle-dark">Manage your notification settings</p>
+</div>
+<span class="material-symbols-outlined text-subtle-light dark:text-subtle-dark">chevron_right</span>
+</a>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 border-t border-border-light dark:border-border-dark bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm">
+<nav class="flex justify-around p-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-lg py-2 text-subtle-light dark:text-subtle-dark" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-lg py-2 text-subtle-light dark:text-subtle-dark" href="#">
+<span class="material-symbols-outlined">list_alt</span>
+<span class="text-xs font-medium">Services</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-lg py-2 text-subtle-light dark:text-subtle-dark" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Alerts</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-lg py-2 text-subtle-light dark:text-subtle-dark" href="#">
+<span class="material-symbols-outlined">campaign</span>
+<span class="text-xs font-medium">Report</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-lg bg-primary/10 py-2 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">settings</span>
+<span class="text-xs font-medium">Settings</span>
+</a>
+</nav>
+<div class="h-safe-area-bottom bg-background-light dark:bg-background-dark"></div>
+</footer>
+</div>
+
+</body></html>
